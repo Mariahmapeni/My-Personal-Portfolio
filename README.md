@@ -2,7 +2,7 @@
 
 Welcome to my portfolio. I'm a data and strategy analyst based in Gaborone, Botswana, with over two years of experience in strategy execution, research, data analytics, business intelligence and performance management.
 
-🌐 **Live site:** https://YOUR-USERNAME.github.io
+🌐 **Live site:** https://mariahmapeni.github.io/My-Personal-Portfolio/
 
 ## About me
 
@@ -35,5 +35,5 @@ I turn data into decisions. I build dashboards, automate reporting and help lead
 
 ## Contact
 
-📧 your.email@example.com
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile)
+📧 mjmapeni@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/mariah-judith-mapeni-0b52b5209)
