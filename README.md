@@ -27,11 +27,13 @@ I turn data into decisions. I build dashboards, automate reporting and help lead
 
 ## Education & certifications
 
-- BSc (Hons) Applied Business Computing, Botswana Accountancy College (2023)
-- CFA Program Candidate (Level I), CFA Institute
-- Microsoft PL-300 Data Analyst Associate (in progress)
-- Diploma in Project Management, Alison (2026)
-- Certificate of Proficiency in Long-Term Insurance, Insurance Institute of South Africa (2025)
+- BSc (Hons) Applied Business Computing, Botswana Accountancy College (June 2023)
+- CFA Program Candidate (Level I), CFA Institute (in progress)
+- Microsoft PL-300 Data Analyst Associate, Microsoft (in progress)
+- Diploma in Project Management, Alison Learning Platform (July 2026)
+- Artificial Intelligence and Business Strategy, LinkedIn Learning (January 2026)
+- Balanced Scorecard and Key Performance Indicators, LinkedIn Learning (December 2025)
+- Certificate of Proficiency (COP) in Long-Term Insurance, Insurance Institute of South Africa (January 2025)
 
 ## Contact
 
